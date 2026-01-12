@@ -1,2 +1,2 @@
 # git-demo
-this is my first repo
+this is my first repo(first repo)
